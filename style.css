@@ -1,0 +1,107 @@
+body {
+    background-color: navy;
+    color: white;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari and Opera */
+}
+
+.custom-scrollbar {
+    -ms-overflow-style: none;  /* Hide scrollbar for Internet Explorer and Edge */
+    scrollbar-width: none;  /* Hide scrollbar for Firefox */
+}
+
+#stories-list-container {
+    display: flex;
+    overflow-x: auto;
+    border-radius: 15px;    
+}
+
+.story-preview {
+    width: 70px;
+}
+
+.story-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 35px auto 5px auto;
+    position: relative;
+    display: flex;
+}
+
+/*Ring for unread stories*/
+.story-unread-ring {
+    border: 3px solid #ff416c;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+/*Ring for Read stories*/
+.story-read-ring {
+    border: 3px solid #ccc;
+    padding: 4px;
+}
+
+.story-add-btn {
+    background-color: #007bff;
+}
+
+.story-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+#story-slides-container {
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+#story-slides-container::-webkit-scrollbar {
+    display: none;
+}
+
+.story-slide {
+    scroll-snap-align: start;
+}
+
+.story-image {
+    background-color: black;
+}
+
+/* Progress Bar styles */
+.story-progress {
+    height: 3px;
+    opacity: 0.8;
+}
+
+.story-progress-bar {
+    height: 100%;
+    border-radius: inherit;
+    width: 0%;
+}
+
+.progress-animate {
+    background-color: #39be10;
+}
+
+/* Navigation overlays */
+.nav-overlay {
+    position: absolute;
+    top: 0;
+    width: 40%;
+    height: 100%;
+    z-index: 5;
+    background: rgba(255, 0, 0, 0.1);
+}
+
+.nav-overlay-left {
+    left: 0;
+}
+
+.nav-overlay-right {
+    right: 0;
+}
